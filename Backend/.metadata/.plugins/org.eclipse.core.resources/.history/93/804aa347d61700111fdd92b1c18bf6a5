@@ -1,0 +1,14 @@
+package com.snipUrl.controller;
+
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class AnalyticsController {
+
+	 private final AnalyticsService analyticsService;
+
+	    @GetMapping("/{shortCode}")
+	    public ResponseEntity<AnalyticsResponse> getAnalytics(@PathVariable String shortCode) {
+	        return ResponseEntity.ok(analyticsService.getAnalytics(shortCode));
+	    }
+}

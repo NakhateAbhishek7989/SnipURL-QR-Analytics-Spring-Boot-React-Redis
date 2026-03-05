@@ -1,0 +1,23 @@
+package com.snipUrl.dto;
+
+import java.util.Map;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class AnalyticsResponse {
+
+	private String shortCode;
+	
+	private String originalUrl;
+	
+	private Map<String, Long> clickByDate;
+}

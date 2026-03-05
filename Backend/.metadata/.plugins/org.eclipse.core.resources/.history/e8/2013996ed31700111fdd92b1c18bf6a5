@@ -1,0 +1,5 @@
+package com.snipUrl.service;
+
+public class AnalyticsService {
+
+}

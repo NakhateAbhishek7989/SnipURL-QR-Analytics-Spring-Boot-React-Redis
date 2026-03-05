@@ -1,0 +1,11 @@
+package com.snipUrl.controller;
+
+public class AnalyticsController {
+
+	 private final AnalyticsService analyticsService;
+
+	    @GetMapping("/{shortCode}")
+	    public ResponseEntity<AnalyticsResponse> getAnalytics(@PathVariable String shortCode) {
+	        return ResponseEntity.ok(analyticsService.getAnalytics(shortCode));
+	    }
+}

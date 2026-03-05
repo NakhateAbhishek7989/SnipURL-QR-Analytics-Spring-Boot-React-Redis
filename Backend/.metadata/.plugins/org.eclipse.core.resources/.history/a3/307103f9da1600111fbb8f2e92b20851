@@ -1,0 +1,23 @@
+package com.snipUrl.config;
+
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+public class RedisConfig {
+
+	
+	public RedisTemplate<String, Object> redisTemplate(RedisConnectionFactory factory)
+	{
+		
+	}
+}
+
+
+
+
+
+
+
+
+
+

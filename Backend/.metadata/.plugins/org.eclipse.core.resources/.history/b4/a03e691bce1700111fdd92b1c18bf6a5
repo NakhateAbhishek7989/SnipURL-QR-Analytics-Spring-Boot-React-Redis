@@ -1,0 +1,13 @@
+package com.snipUrl.service;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class QrCodeService {
+
+	public byte[] generateQrCode(String url, int width, int height)
+	{
+		
+	}
+	
+}

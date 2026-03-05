@@ -1,0 +1,5 @@
+package com.snipUrl.dto;
+
+public class UrlResponse {
+
+}

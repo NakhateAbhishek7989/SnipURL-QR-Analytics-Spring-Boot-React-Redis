@@ -1,0 +1,5 @@
+package com.snipUrl.repository;
+
+public interface ClickEventRepository {
+
+}

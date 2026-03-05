@@ -1,0 +1,8 @@
+package com.snipUrl.repository;
+
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface UrlRepository {
+
+}
